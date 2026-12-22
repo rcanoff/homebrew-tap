@@ -1,6 +1,6 @@
 cask "abridge" do
-  version "0.13.1"
-  sha256 "b3f0b0edfcbb3df7e6a3ca8c7ab7d6418388133fbfc07961e42ed11b6442ba1d"
+  version "0.14.0"
+  sha256 "0d080993fb73e0b05db353d454f02910f1f1b0ad04bc48cef263cf118cca1c06"
 
   url "https://github.com/rcanoff/abridge/releases/download/v#{version}/ABridge-#{version}.dmg"
   name "ABridge"
